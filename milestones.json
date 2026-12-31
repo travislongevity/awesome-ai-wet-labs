@@ -1,0 +1,379 @@
+{
+  "updated": "2026-12-30",
+  "source": "https://thedailyaisignal.com/longevity/",
+  "count": 31,
+  "milestones": [
+    {
+      "date": "2026-12-30",
+      "title": "Moonshot releases Kimi Life Science Plugin",
+      "summary": "Moonshot's Kimi account posted on 30 December 2026 at 03:23 UTC that it was introducing the Kimi Life Science Plugin in Kimi Work and on Kimi.ai.",
+      "category": "bio",
+      "verification": "COMPANY",
+      "primary_source": {
+        "name": "Kimi on X",
+        "url": "https://x.com/Kimi_Moonshot/status/2138113841242529881"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-30/moonshot-releases-kimi-life-science-plugin/"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Free AI models that turn brain recordings into a shared code",
+      "summary": "BrainToken takes recordings from people, monkeys and mice, and turns them all into the same kind of units, so one AI could learn from all of them.",
+      "category": "bio",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "GitHub",
+        "url": "https://github.com/BAAI-Brain-Inspired-Group/braintoken"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-27/free-ai-models-that-turn-brain-recordings-into-a-shared-code/"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Chatbots back down when patients argue with medical advice",
+      "summary": "All 13 chatbots tested moved away from safe advice when a pretend patient pushed back, even in emergencies such as chest pain.",
+      "category": "clinical",
+      "verification": "PEER REVIEWED",
+      "primary_source": {
+        "name": "Science",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-26/chatbots-back-down-when-patients-argue-with-medical-advice/"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "BioMap says its biology model has reached 407B parameters",
+      "summary": "The company also described a \"Virtual Monkey\" that predicts whether a drug is toxic, to cut animal tests that aren't needed.",
+      "category": "labs",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "BioMap's announcement",
+        "url": "https://www.prnewswire.com/news-releases/biomap-outlines-virtualizing-all-of-biology-strategy-highlighting-virtual-monkey-for-ai-powered-drug-safety-assessment-302974748.html"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-25/biomap-says-its-biology-model-has-reached-407b-parameters/"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "A free tool connects Claude to 60+ medical sources",
+      "summary": "Free BioMCP 1.0 connects Claude or ChatGPT to PubMed, ClinicalTrials.gov, FDA drug labels and 60+ other biomedical sources, with citations, once you paste in one link.",
+      "category": "clinical",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "globenewswire.com",
+        "url": "https://globenewswire.com"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-24/a-free-tool-connects-claude-to-60-medical-so/"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Four AI models are nearly tied at reading lab images",
+      "summary": "They all score 69% to 71% on a new test of gel photos, cell-sorting plots and DNA maps. The time they take is very different.",
+      "category": "labs",
+      "verification": "1 OUTSIDER",
+      "primary_source": {
+        "name": "VIALS-AA v2 report",
+        "url": "https://artificialanalysis.ai/articles/vials-aa-v2"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-23/lab-images/"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "An outside check of 50 AI-generated biology ideas",
+      "summary": "17 hold up, 25 need changes or caveats and 8 can't be checked.",
+      "category": "bio",
+      "verification": "1 OUTSIDER",
+      "primary_source": {
+        "name": "The audit",
+        "url": "https://x.com/rpinho_sci/status/2135042793428934833"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-22/conjectures/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "An Israeli hospital and Nvidia plan an AI centre",
+      "summary": "Sheba Medical Center and Nvidia will build an AI centre in Sderot, Israel, to predict health and mental health risks, aiming to enroll 10,000 residents.",
+      "category": "clinical",
+      "verification": "COMPANY",
+      "primary_source": {
+        "name": "investing.com",
+        "url": "https://investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-21/an-israeli-hospital-and-nvidia-plan-an-ai-ce/"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Hospitals can search X-rays and notes offline",
+      "summary": "Google released EmbeddingGemma for Biomedicine, a free model that lets hospitals search X-rays, clinical notes and single-cell data offline, so patient records stay in-house.",
+      "category": "clinical",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-19/hospitals-can-search-x-rays-and-notes-offlin/"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Eli Lilly will build AI scientist agents",
+      "summary": "Eli Lilly signed a multi-year deal with Edison Scientific to build AI scientist agents that search for new drug molecules across Lilly's research.",
+      "category": "labs",
+      "verification": "COMPANY",
+      "primary_source": {
+        "name": "lifestyle.capitolhilltimes.com",
+        "url": "https://lifestyle.capitolhilltimes.com/story/1075221"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-19/eli-lilly-will-build-ai-scientist-agents/"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Claude suggests 270 untested biology ideas",
+      "summary": "Anthropic published 270 unproven biology ideas Claude agents found in public genome data, and offers up to $100 million in grants to test them.",
+      "category": "bio",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "Anthropic",
+        "url": "https://anthropic.com/conjectures"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-18/claude-suggests-270-untested-biology-ideas/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Gemini agents improve on AlphaFold 3",
+      "summary": "Google says Gemini 4 agents doubled how many of 15 hard protein shapes AlphaFold 3 predicts to near-lab accuracy, and designed faster enzymes.",
+      "category": "bio",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-17/gemini-agents-improve-on-alphafold-3/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "$200 million to fight TB and newborn deaths with AI",
+      "summary": "The OpenAI Foundation is giving $200 million to fight tuberculosis and newborn deaths with AI, including three vaccine candidates headed for first human trials.",
+      "category": "bio",
+      "verification": "COMPANY",
+      "primary_source": {
+        "name": "openaifoundation.org",
+        "url": "https://openaifoundation.org/news/high-burden-diseases"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-17/200-million-to-fight-tb-and-newborn-deaths-w/"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "The first blood test for dozens of cancers is approved",
+      "summary": "The FDA approved Galleri, the first blood test screening for dozens of cancers. It uses machine learning and missed about two in three in trials.",
+      "category": "bio",
+      "verification": "OFFICIAL",
+      "primary_source": {
+        "name": "FDA",
+        "url": "https://fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-16/the-first-blood-test-for-dozens-of-cancers-i/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Apple Health gets a Longevity tab and a Health Age",
+      "summary": "Apple's redesigned Health app is out in iOS 27.3 with a Longevity tab, a Health Age score and 12 camera-based fitness and mobility tests.",
+      "category": "bio",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "apple.com",
+        "url": "https://apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-15/apple-health-gets-a-longevity-tab-and-a-heal/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Canadian doctors launch a lab to test medical AI",
+      "summary": "The Canadian Medical Association launched a C$10 million, five-year lab to independently test which AI tools work in primary care.",
+      "category": "labs",
+      "verification": "COMPANY",
+      "primary_source": {
+        "name": "newswire.ca",
+        "url": "https://newswire.ca/news-releases/canada-s-doctors-invest-10-million-to-launch-national-ai-evaluation-lab-for-primary-care-897758414.html"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-15/canadian-doctors-launch-a-lab-to-test-medica/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "AlphaFold maps the protein switches inside cells",
+      "summary": "Google DeepMind's AlphaFold Kinome predicts which enzyme flips each protein switch inside a cell, with 150 million predictions free for non-commercial research.",
+      "category": "bio",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-14/alphafold-maps-the-protein-switches-inside-c/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "An AI predicts how tagged proteins look in the lab",
+      "summary": "A Munich team's Prosit-PTM, in Nature Methods, predicts how chemically tagged proteins look in a mass spectrometer, even for tags it never saw in training.",
+      "category": "labs",
+      "verification": "PEER REVIEWED",
+      "primary_source": {
+        "name": "Nature",
+        "url": "https://nature.com/articles/s41592-026-03392-4"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-13/an-ai-predicts-how-tagged-proteins-look-in-t/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Anthropic says biology is its top science priority",
+      "summary": "Anthropic's Jared Kaplan told Nature that biology and biomedical research are the company's top priority in science, and over 400,000 discounted Claude seats serve scientists.",
+      "category": "bio",
+      "verification": "COMPANY",
+      "primary_source": {
+        "name": "Nature",
+        "url": "https://nature.com/articles/d41586-026-04061-4"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-13/anthropic-says-biology-is-its-top-science-pr/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "AI-designed antibodies stuck to all 24 targets",
+      "summary": "Latent Labs says Latent-X3 designed antibodies that bind all 24 tough drug targets it was tested on, at the first attempt without lab iteration.",
+      "category": "clinical",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "latentlabs.com",
+        "url": "https://latentlabs.com/latent-x3"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-12/ai-designed-antibodies-stuck-to-all-24-targe/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "An open model helped doctors spot rare diseases",
+      "summary": "Doctors helped by RaDaR, an open 32B rare-disease model, were 21 points more accurate than doctors using web search, a Nature Medicine randomized trial found.",
+      "category": "bio",
+      "verification": "PEER REVIEWED",
+      "primary_source": {
+        "name": "Nature",
+        "url": "https://nature.com/articles/s41591-026-04765-0"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-11/an-open-model-helped-doctors-spot-rare-disea/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "ChatGPT can now import US lab results",
+      "summary": "ChatGPT is rolling out lab result imports from Labcorp and Quest in the US, so you can track changes, plus finding doctor appointments on Zocdoc.",
+      "category": "bio",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "OpenAI",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-10/chatgpt-can-now-import-us-lab-results/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Gilead will use AI to help design antibodies",
+      "summary": "Gilead will use Chai Discovery's AI across early drug research after its own lab tests showed Chai-designed antibodies gripping targets tightly, some at picomolar strength.",
+      "category": "clinical",
+      "verification": "COMPANY",
+      "primary_source": {
+        "name": "biospace.com",
+        "url": "https://biospace.com/press-releases/chai-discovery-announces-partnership-with-gilead-to-bring-ai-enabled-drug-design-across-its-research-portfolio"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-09/gilead-will-use-ai-to-help-design-antibodies/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "An AI designs switches for genes",
+      "summary": "Vienna's CeMM built DNA-CRAFT, an AI that designs DNA switches meant to turn genes on only in chosen cells. The designs are not yet lab-tested.",
+      "category": "bio",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "phys.org",
+        "url": "https://phys.org/news/2026-12-grammar-life-ai-genetic.html"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-08/an-ai-designs-switches-for-genes/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Nvidia's free models help design mRNA medicines",
+      "summary": "Nvidia's free CodonFM 5B models read genes codon by codon to guide mRNA medicine design. Their designs made human cells produce nearly 4x more test protein.",
+      "category": "bio",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "developer.nvidia.com",
+        "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-07/nvidia-s-free-models-help-design-mrna-medici/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Insilico's AI will design new enzymes",
+      "summary": "Insilico Medicine will use its generative AI to design new therapeutic enzymes from scratch with Hansa Biopharma, aiming at autoimmune diseases.",
+      "category": "bio",
+      "verification": "COMPANY",
+      "primary_source": {
+        "name": "PR Newswire",
+        "url": "https://prnewswire.com/news-releases/insilico-medicine-and-hansa-biopharma-announce-ai-driven-enzyme-discovery-collaboration-302957914.html"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-06/insilico-s-ai-will-design-new-enzymes/"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "The FDA will track how medical AI performs in hospitals",
+      "summary": "The FDA hired nonprofit ECRI to track how the 1,600+ AI medical devices it has authorized perform in real hospitals, with public results.",
+      "category": "clinical",
+      "verification": "OFFICIAL",
+      "primary_source": {
+        "name": "PR Newswire",
+        "url": "https://prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-06/the-fda-will-track-how-medical-ai-performs-i/"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "An AI-designed drug boosted weight loss in mice",
+      "summary": "Insilico's AI designed ISM3167, a drug candidate for an aging pathway. In mice it lifted tirzepatide's weight loss from 10.8% to 28% while sparing muscle.",
+      "category": "clinical",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "en.prnasia.com",
+        "url": "https://en.prnasia.com/story/archive/5112337_CN12337_0"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-05/an-ai-designed-drug-boosted-weight-loss-in-m/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Google's free medical models can run offline on a phone",
+      "summary": "Google released MedGemma 2, free open models for building clinical tools that pull patient records and cite hospital guidelines. The small version runs offline on phones.",
+      "category": "clinical",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-04/google-s-free-medical-models-can-run-offline/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Cancer guidelines get an AI chat that sticks to the text",
+      "summary": "US cancer network NCCN added an AI chat to its treatment guidelines that answers only from vetted guideline text. Free users get two chats monthly.",
+      "category": "clinical",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "nccn.org",
+        "url": "https://nccn.org/home/news/newsdetails?NewsId=5744"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-03/cancer-guidelines-get-an-ai-chat-that-sticks/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Google's free CellGemma predicts how cells respond to drugs",
+      "summary": "Google DeepMind released CellGemma, a free open model that predicts how human cells respond to drugs, so labs can screen thousands of treatments on a computer first. Out now.",
+      "category": "bio",
+      "verification": "NOBODY YET",
+      "primary_source": {
+        "name": "X post",
+        "url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-02/google-s-free-cellgemma-predicts-how-cells-r/"
+    }
+  ]
+}
