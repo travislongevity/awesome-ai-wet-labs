@@ -11,11 +11,11 @@ Every entry links directly to its primary paper, release, or benchmark and carri
 
 ---
 
-## Snapshot (Updated 2026-12-30)
+## Snapshot (Updated 2026-12-31)
 
-- **31** verified milestones tracked
+- **32** verified milestones tracked
 - **5** automated wet labs & AI scientist entries
-- **16** biology, protein & aging model entries
+- **17** biology, protein & aging model entries
 - **10** clinical, hospital & diagnostic AI entries
 - **7** entries independently tested, peer reviewed, or independently reported
 
@@ -42,10 +42,11 @@ Every entry links directly to its primary paper, release, or benchmark and carri
 | 2026-12-13 | **An AI predicts how tagged proteins look in the lab:** A Munich team's Prosit-PTM, in Nature Methods, predicts how chemically tagged proteins look in a mass spectrometer, even for tags it never saw in training. | `PEER REVIEWED` | [Nature](https://nature.com/articles/s41592-026-03392-4) | [Receipts](https://thedailyaisignal.com/2026-12-13/an-ai-predicts-how-tagged-proteins-look-in-t/) |
 
 
-## 2. Biology, Proteins & Aging Research (16)
+## 2. Biology, Proteins & Aging Research (17)
 
 | Date | Milestone | Verification | Primary Source | Receipts |
 |---|---|---|---|---|
+| 2026-12-31 | **Veea and NovaGen complete longevity share-exchange combination:** Veea announced at 17:15 ET on 30 December 2026, 22:15 UTC, that it completed its share exchange with NovaGen Longevity on 23 December. | `COMPANY` | [GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/30/3428688/0/en/veea-and-novagen-longevity-complete-combination-to-build-an-ai-powered-longevity-and-regenerative-medicine-platform.html) | [Receipts](https://thedailyaisignal.com/2026-12-31/veea-and-novagen-complete-longevity-share-exchange-combination/) |
 | 2026-12-30 | **Moonshot releases Kimi Life Science Plugin:** Moonshot's Kimi account posted on 30 December 2026 at 03:23 UTC that it was introducing the Kimi Life Science Plugin in Kimi Work and on Kimi.ai. | `COMPANY` | [Kimi on X](https://x.com/Kimi_Moonshot/status/2138113841242529881) | [Receipts](https://thedailyaisignal.com/2026-12-30/moonshot-releases-kimi-life-science-plugin/) |
 | 2026-12-27 | **Free AI models that turn brain recordings into a shared code:** BrainToken takes recordings from people, monkeys and mice, and turns them all into the same kind of units, so one AI could learn from all of them. | `NOBODY YET` | [GitHub](https://github.com/BAAI-Brain-Inspired-Group/braintoken) | [Receipts](https://thedailyaisignal.com/2026-12-27/free-ai-models-that-turn-brain-recordings-into-a-shared-code/) |
 | 2026-12-22 | **An outside check of 50 AI-generated biology ideas:** 17 hold up, 25 need changes or caveats and 8 can't be checked. | `1 OUTSIDER` | [The audit](https://x.com/rpinho_sci/status/2135042793428934833) | [Receipts](https://thedailyaisignal.com/2026-12-22/conjectures/) |
