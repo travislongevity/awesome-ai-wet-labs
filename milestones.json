@@ -1,8 +1,20 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "https://thedailyaisignal.com/longevity/",
-  "count": 31,
+  "count": 32,
   "milestones": [
+    {
+      "date": "2026-12-31",
+      "title": "Veea and NovaGen complete longevity share-exchange combination",
+      "summary": "Veea announced at 17:15 ET on 30 December 2026, 22:15 UTC, that it completed its share exchange with NovaGen Longevity on 23 December.",
+      "category": "bio",
+      "verification": "COMPANY",
+      "primary_source": {
+        "name": "GlobeNewswire",
+        "url": "https://www.globenewswire.com/news-release/2026/12/30/3428688/0/en/veea-and-novagen-longevity-complete-combination-to-build-an-ai-powered-longevity-and-regenerative-medicine-platform.html"
+      },
+      "receipts_url": "https://thedailyaisignal.com/2026-12-31/veea-and-novagen-complete-longevity-share-exchange-combination/"
+    },
     {
       "date": "2026-12-30",
       "title": "Moonshot releases Kimi Life Science Plugin",
