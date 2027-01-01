@@ -11,7 +11,7 @@ Every entry links directly to its primary paper, release, or benchmark and carri
 
 ---
 
-## Snapshot (Updated 2026-12-31)
+## Snapshot (Updated 2027-01-01)
 
 - **32** verified milestones tracked
 - **5** automated wet labs & AI scientist entries
